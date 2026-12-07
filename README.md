@@ -121,7 +121,8 @@ Os registros visuais dos testes estão organizados na pasta `screenshots/`.
 - `nmap.png`: reconhecimento de portas e serviços.
 - `ftp-medusa.png`: teste de autenticação FTP.
 - `smb-anonymous.png`: listagem de compartilhamentos SMB.
-- `enum-smb-users.png`: enumeração de usuários SMB.
+![Enumeração SMB - Parte 1](enum4linux.1.png)
+![Enumeração SMB - Parte 2](enum4linux.2.png)
 
 ## 8. Limitações do laboratório
 
